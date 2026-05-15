@@ -1,0 +1,16 @@
+# Artefactos pesados: NO versionar los heredados de Practica 1.
+# El practica2_model.pkl SI se entrega segun el enunciado.
+artifacts/preprocessor.pkl
+artifacts/filter.pkl
+artifacts/_uploaded_model.pkl
+# artifacts/practica2_model.pkl   # <- este SI se entrega (descomenta si usas git-lfs)
+# artifacts/feature_schema.json   # <- este SI se entrega
+
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+uv.lock
+
+# Cache HuggingFace
+.cache/
